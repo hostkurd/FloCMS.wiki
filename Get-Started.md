@@ -4,10 +4,11 @@
 
 ## Installation
 
-To Create a new project, install it via Composer:
+### To Create a new project, install it via Composer:
+The following code makes a flo project with the name project-name<br> you can change the **project-name** to your project name...
 
 ```bash
-composer create-project hostkurd/flocms
+composer create-project hostkurd/flocms project-name
 ```
 
 ## Database
