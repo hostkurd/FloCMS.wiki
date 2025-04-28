@@ -7,7 +7,7 @@ You can Use The flo cms built in Validator class
 * **Min**: Checks the max character or value of the input text.
 * **In**: the input value must be within the given data range or value.
 
-### Sample:
+### Sample Validator:
 The following sample showcases the usage of the Flocms Validator.
 ```php
 /* Sample Data */
