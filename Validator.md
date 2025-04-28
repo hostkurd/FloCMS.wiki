@@ -1,13 +1,13 @@
 
 You can Use The flo cms built in Validator class
-### Validator Rules:
+### Validator Rules
 * **String**: check for the input value whether is string or not.
 * **Integer**: checks the input in is integer.
 * **Max**: Checks the max character or value of the input text.
 * **Min**: Checks the max character or value of the input text.
 * **In**: the input value must be within the given data range or value.
 
-### Sample Validator:
+### Sample Validator
 The following sample showcases the usage of the Flocms Validator.
 ```php
 /* Sample Data */
