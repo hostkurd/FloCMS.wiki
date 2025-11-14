@@ -1,6 +1,6 @@
 FloCMS templating engine provides a powerful and expressive syntax for building views. Here's a summary of common Blade syntaxes:
 
-### 1. Displaying Data:
+## 1. Displaying Data:
 **Escaped Data:**
 This automatically escapes HTML entities, preventing XSS attacks. Unescaped Data.
 ```html
@@ -12,7 +12,7 @@ Use with caution, as it can be a security risk if the data comes from user input
   <p> this is Title: {!! $variable !!} </p>
 ```
 
-### 2. Control Structures:
+## 2. Control Structures:
 FLO Template Engine provides directives for common PHP control structures, making templates cleaner. if statements.
 
 ### Condition:
