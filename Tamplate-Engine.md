@@ -59,7 +59,7 @@ FLO Template Engine provides directives for common PHP control structures, makin
     @endforelse
 ```
 
-### 3. Other Directives:
+## 3. Other Directives:
 
 * **Get Config Data**
 ```php
